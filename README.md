@@ -174,59 +174,6 @@ I built Agro's backend using Django REST framework and Python.
 ```
 ---
 
-# <img src="assets/icons/aya.jpg" width="40" alt=""> Aya Market
-
-*Built for Aya Innovations LLC · Available in London*
-
-Grocery delivery for African and Caribbean food in London. Customers shop Ghanaian, Nigerian and Jamaican markets and get same-evening delivery.
-
-- Shop by dish: pick a meal and the cart fills with its ingredients
-- Browse by market or by aisle
-- Apple Pay checkout without an account
-
----
-
-<p>
-  <img src="assets/ayamarket/aya-1.jpg" width="160" alt="Aya Market screenshot 1">
-  <img src="assets/ayamarket/aya-2.jpg" width="160" alt="Aya Market screenshot 2">
-  <img src="assets/ayamarket/aya-3.jpg" width="160" alt="Aya Market screenshot 3">
-  <img src="assets/ayamarket/aya-4.jpg" width="160" alt="Aya Market screenshot 4">
-  <img src="assets/ayamarket/aya-5.jpg" width="160" alt="Aya Market screenshot 5">
-</p>
-
----
-
-[![AppStore copy](https://github.com/Jona1995n/Portfolio/assets/79124628/2517ee73-9e66-44a8-a88a-d705cea77067)](https://apps.apple.com/us/app/id6753122267)
-
----
-
-# <img src="assets/icons/revano.jpg" width="40" alt=""> REVANO
-
-*Website · Built for REVANO*
-
-The website for REVANO, a collision repair network serving drivers in New York City, White Plains, Stamford and New Rochelle. It covers towing, collision repair, glass and insurance claims, and gets drivers to a free estimate quickly.
-
-- Free estimate and tow requests from every page
-- Service pages for collision, paint, glass, tint and insurance claims
-- A four-step guide from uploading photos to pickup
-
----
-
-<p>
-  <img src="assets/revano/revano-web-1.jpg" width="400" alt="REVANO website, homepage on desktop">
-  <img src="assets/revano/revano-web-2.jpg" width="400" alt="REVANO website, services on desktop">
-</p>
-<p>
-  <img src="assets/revano/revano-1.jpg" width="160" alt="REVANO website, homepage on mobile">
-  <img src="assets/revano/revano-2.jpg" width="160" alt="REVANO website, trust badges on mobile">
-  <img src="assets/revano/revano-4.jpg" width="160" alt="REVANO website, services on mobile">
-  <img src="assets/revano/revano-5.jpg" width="160" alt="REVANO website, how it works on mobile">
-</p>
-
-[Visit revanohq.com](https://www.revanohq.com/)
-
----
-
 CONTACT INFO
 
 Jonathan Nunez
