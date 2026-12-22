@@ -85,7 +85,7 @@ TECHNOLOGIES:
 
 ---
 
-# 📈 ShelfTicker
+# <img src="assets/icons/shelfticker.png" width="40" alt=""> ShelfTicker
 
 Android app that turns grocery receipts into per-store price history, comparing every item with your last visit like a stock ticker.
 
