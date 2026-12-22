@@ -4,44 +4,16 @@
 
 ---
 
-# <img src="assets/icons/agrochess.jpg" width="40" alt=""> Agro Chess
-
-Fast, timed chess for quick matches on the go, against friends or the computer.
-
-- Time controls from 1 to 20 minutes
-- Countdown clocks for each player
-- One tap back to the menu to start a new game
-
-[Play in your browser](https://agrotechlabs.com/games/agrochess/)
-
----
-
-<p>
-  <img src="assets/agrochess/01-home.png" width="260" alt="AgroChess home screen">
-  <img src="assets/agrochess/02-bots.png" width="260" alt="AgroChess play the computer">
-  <img src="assets/agrochess/03-game.png" width="260" alt="AgroChess game in progress">
-</p>
-
----
-
-TECHNOLOGIES:
-- Unity
-- C#
-- XCode
-  
----
-
-[![AppStore copy](https://github.com/Jona1995n/Portfolio/assets/79124628/2517ee73-9e66-44a8-a88a-d705cea77067)](https://apps.apple.com/us/app/agro-chess/id6541750926?platform=iphone)
-
----
-
 # <img src="assets/icons/hiredharbor.jpg" width="40" alt=""> Hired Harbor
 
-A job-search companion for organizing and tracking applications in one place.
+Native iOS app for tracking job applications through every stage of a hiring pipeline, also available on Google Play.
 
-- Track and bookmark applications
-- Charts of your application activity
-- Export your applications as a CSV report
+- **UI & architecture:** SwiftUI with MVVM
+- **Persistence:** SwiftData for applications, recruiters and stage history
+- **Analytics:** Swift Charts for application activity, interview/offer rates and stage timelines
+- **Monetization:** StoreKit 2 subscriptions (Premium) plus Google Mobile Ads
+- **Concurrency & testing:** async/await throughout; XCTest unit tests
+- **Export:** CSV report generation from the local store
 
 ---
 
@@ -71,13 +43,90 @@ TECHNOLOGIES:
 
 ---
 
+# <img src="assets/icons/agrochess.jpg" width="40" alt=""> Agro Chess
+
+Cross-platform chess app (iOS, Android and web) with offline bots and real-time online play. Rebuilt from an earlier Unity version as a TypeScript monorepo.
+
+- **Monorepo:** npm workspaces with `shared/` (wire protocol, time controls, chat filter), `server/` and `client/`
+- **Client:** React 19 + Vite, wrapped as native iOS and Android apps with Capacitor
+- **Chess engine:** custom 0x88 move generator with alpha-beta search and an opening book, running in a Web Worker. Verified against standard perft suites; searches ~200k positions/sec versus ~450/sec with chess.js. Three difficulty levels, the hardest reaching depth 5+ within a 1.8 s budget
+- **Game server:** Node WebSocket server and the single source of truth online: it validates every move and runs the clocks, so a modified client can't cheat on time or legality
+- **Multiplayer:** private room codes, quick-match queues by time control, reconnect-and-resume within 60 s (even after the app is killed), rematches, rate limiting, chat filtering and report/block
+- **Infrastructure:** Docker image deployed on Fly.io behind `wss://chess.agrotechlabs.com`, with health checks; player reports emailed via Nodemailer
+- **Testing:** Vitest suites across shared, server and client; strict TypeScript typechecking
+
+[Play in your browser](https://agrotechlabs.com/games/agrochess/)
+
+---
+
+<p>
+  <img src="assets/agrochess/01-home.png" width="260" alt="AgroChess home screen">
+  <img src="assets/agrochess/02-bots.png" width="260" alt="AgroChess play the computer">
+  <img src="assets/agrochess/03-game.png" width="260" alt="AgroChess game in progress">
+</p>
+
+---
+
+TECHNOLOGIES:
+- TypeScript
+- React
+- Vite
+- Capacitor
+- Node.js
+- WebSockets
+- Web Workers
+- Docker
+- Fly.io
+- Vitest
+
+---
+
+[![AppStore copy](https://github.com/Jona1995n/Portfolio/assets/79124628/2517ee73-9e66-44a8-a88a-d705cea77067)](https://apps.apple.com/us/app/agro-chess/id6541750926?platform=iphone)
+
+---
+
+# 📈 ShelfTicker
+
+Android app that turns grocery receipts into per-store price history, comparing every item with your last visit like a stock ticker.
+
+- **On-device OCR:** Google ML Kit text recognition, so scanning works offline and receipts never leave the phone
+- **Receipt parser:** custom parser for common US receipt formats: Costco item numbers, tax flags and instant-savings discount lines, `2 @ 3.49` quantity lines, per-pound items and Walmart-style barcode suffixes. Covered by JVM unit tests
+- **Validation:** review screen flags when parsed line items don't add up to the receipt total
+- **Data layer:** Room database with DAOs and a market-analytics layer that computes biggest movers, a same-basket index across visits and an overall store index
+- **UI:** Jetpack Compose with Material 3 and Navigation Compose; custom sparkline and price-history charts; receipt-shaped PDF export through the share sheet
+- **Release builds:** R8 shrinking and obfuscation, with mapping files kept for de-obfuscating crash reports
+
+---
+
+<p>
+  <img src="assets/shelfticker/1-home.png" width="200" alt="ShelfTicker home screen">
+  <img src="assets/shelfticker/3-trip.png" width="200" alt="ShelfTicker trip view">
+  <img src="assets/shelfticker/4-movers.png" width="200" alt="ShelfTicker store movers">
+  <img src="assets/shelfticker/6-receipt.png" width="200" alt="ShelfTicker digital receipt">
+</p>
+
+---
+
+TECHNOLOGIES:
+- Kotlin
+- Jetpack Compose
+- Material 3
+- Room
+- Google ML Kit (text recognition)
+- Navigation Compose
+- R8 (shrinking and obfuscation)
+
+---
+
 # <img src="assets/icons/agro.jpg" width="40" alt=""> Agro Booking
 
-Appointment booking for everyday services, from haircuts and dental checkups to car service and pet care.
+Native iOS appointment-booking platform with a custom backend, connecting customers with local service providers.
 
-- Live provider availability
-- Instant confirmations and reminders
-- Ratings and reviews
+- **iOS client:** UIKit and Swift with MVVM; Realm as the local database
+- **Backend:** Django REST Framework API in Python with token authentication (endpoints below)
+- **Roles:** user authentication with admin and basic-user roles
+- **Real-time:** WebSocket-based chat between customers and providers; push notifications through APNs
+- **Services:** Firebase, Google Maps for provider locations, Google Mobile Ads
 
 ---
 
