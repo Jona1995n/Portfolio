@@ -26,7 +26,8 @@ Native iOS app for tracking job applications through every stage of a hiring pip
 
 ---
 
-TECHNOLOGIES:
+### Tech stack
+
 - Swift
 - SwiftUI
 - SwiftData
@@ -67,7 +68,8 @@ Cross-platform chess app (iOS, Android and web) with offline bots and real-time 
 
 ---
 
-TECHNOLOGIES:
+### Tech stack
+
 - TypeScript
 - React
 - Vite
@@ -107,7 +109,8 @@ Android app that turns grocery receipts into per-store price history, comparing 
 
 ---
 
-TECHNOLOGIES:
+### Tech stack
+
 - Kotlin
 - Jetpack Compose
 - Material 3
@@ -139,7 +142,8 @@ Native iOS appointment-booking platform with a custom backend, connecting custom
 
 ---
 
-TECHNOLOGIES:
+### Tech stack
+
 - UIkit
 - Swift
 - MVVM
